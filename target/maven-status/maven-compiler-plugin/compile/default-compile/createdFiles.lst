@@ -1,0 +1,4 @@
+com\example\tp1_rest\Tp1RestApplication.class
+com\example\tp1_rest\controller\UserController.class
+com\example\tp1_rest\model\User.class
+com\example\tp1_rest\service\UserService.class
